@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 360" fill="none" aria-hidden="true">
+  <!-- lavender braid saree look -->
+  <ellipse cx="140" cy="340" rx="90" ry="12" fill="#E8D5F0" opacity=".55"/>
+  <!-- body / blouse -->
+  <path d="M95 175c8-18 28-30 45-30s37 12 45 30l12 55c2 12-4 22-14 26l-38 10-38-10c-10-4-16-14-14-26l12-55z" fill="#C9A0DC"/>
+  <path d="M108 200h64l-4 48H112l-4-48z" fill="#B588CF"/>
+  <!-- saree drape -->
+  <path d="M90 230c20 8 40 14 50 14s30-6 50-14v70c-18 12-36 18-50 18s-32-6-50-18V230z" fill="#D4B5E8"/>
+  <path d="M140 244c-8 0-22-4-36-10v56c12 8 24 12 36 12s24-4 36-12v-56c-14 6-28 10-36 10z" fill="#C9A0DC"/>
+  <!-- gold belt -->
+  <rect x="102" y="236" width="76" height="10" rx="5" fill="#D4AF37"/>
+  <circle cx="140" cy="241" r="4" fill="#F0D78C"/>
+  <!-- neck -->
+  <rect x="128" y="128" width="24" height="28" rx="10" fill="#E8C4B0"/>
+  <!-- head -->
+  <circle cx="140" cy="98" r="42" fill="#E8C4B0"/>
+  <!-- hair base -->
+  <path d="M98 100c2-36 28-58 42-58s40 22 42 58c-6-18-20-28-42-28s-36 10-42 28z" fill="#2A2A2A"/>
+  <path d="M100 95c4 8 10 14 18 18-8 4-14 12-16 22-12-10-16-28-2-40z" fill="#2A2A2A"/>
+  <path d="M180 95c-4 8-10 14-18 18 8 4 14 12 16 22 12-10 16-28 2-40z" fill="#2A2A2A"/>
+  <!-- braid -->
+  <path d="M168 130c10 8 16 22 14 40-2 16-10 28-8 44 2 12 10 18 8 30-14-8-22-22-20-38 2-14 10-24 8-38-2-12-8-22-2-38z" fill="#2A2A2A"/>
+  <circle cx="182" cy="150" r="7" fill="#1a1a1a"/>
+  <circle cx="178" cy="172" r="7" fill="#1a1a1a"/>
+  <circle cx="184" cy="194" r="7" fill="#1a1a1a"/>
+  <circle cx="176" cy="216" r="6" fill="#1a1a1a"/>
+  <!-- face -->
+  <ellipse cx="126" cy="100" rx="4" ry="5" fill="#2A2A2A"/>
+  <ellipse cx="154" cy="100" rx="4" ry="5" fill="#2A2A2A"/>
+  <path d="M124 98c2-3 5-4 8-2" stroke="#2A2A2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M148 96c3-2 6-1 8 2" stroke="#2A2A2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M132 118c4 5 12 5 16 0" stroke="#C97B84" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="118" cy="110" r="5" fill="#F0B8B0" opacity=".55"/>
+  <circle cx="162" cy="110" r="5" fill="#F0B8B0" opacity=".55"/>
+  <!-- nose stud -->
+  <circle cx="148" cy="112" r="2" fill="#D4AF37"/>
+  <!-- jhumka -->
+  <circle cx="98" cy="112" r="5" fill="#D4AF37"/>
+  <circle cx="98" cy="122" r="3.5" fill="#E6B422"/>
+  <path d="M98 126v8M94 130h8" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M102 108c8-2 14-2 18 0" stroke="#D4AF37" stroke-width="1.2" fill="none"/>
+  <!-- necklace -->
+  <path d="M122 148c8 10 28 10 36 0" stroke="#D4AF37" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- hand near earring -->
+  <ellipse cx="88" cy="118" rx="10" ry="8" fill="#E8C4B0"/>
+  <!-- bangles arm -->
+  <path d="M78 200c-8 20-6 40 2 55" stroke="#E8C4B0" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="76" cy="218" r="7" fill="#C9A0DC"/>
+  <circle cx="74" cy="230" r="7" fill="#F7F2F8"/>
+  <circle cx="74" cy="242" r="7" fill="#E6B422"/>
+</svg>

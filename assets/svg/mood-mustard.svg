@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 360" fill="none" aria-hidden="true">
+  <ellipse cx="140" cy="340" rx="90" ry="12" fill="#E8E0C8" opacity=".55"/>
+  <!-- pants -->
+  <path d="M110 250h26v75c-10 2-20 2-26 0V250z" fill="#2A2A2A"/>
+  <path d="M144 250h26v75c-6 2-16 2-26 0V250z" fill="#1A1A1A"/>
+  <!-- black top -->
+  <path d="M112 175h56l6 75H106l6-75z" fill="#2A2A2A"/>
+  <!-- mustard shirt open -->
+  <path d="M88 160c12-8 28-14 40-14h4l8 120H96l-8-106z" fill="#E6B422"/>
+  <path d="M152 146c12 0 28 6 40 14l-8 106h-44l8-120h4z" fill="#D4A01E"/>
+  <circle cx="108" cy="190" r="3" fill="#C48E10"/>
+  <circle cx="108" cy="210" r="3" fill="#C48E10"/>
+  <circle cx="108" cy="230" r="3" fill="#C48E10"/>
+  <circle cx="172" cy="190" r="3" fill="#B8860B"/>
+  <circle cx="172" cy="210" r="3" fill="#B8860B"/>
+  <!-- bag -->
+  <path d="M168 200c8 0 18 8 18 22v28c0 6-4 10-10 10h-16c-6 0-10-4-10-10v-28c0-14 8-22 18-22z" fill="#2A2A2A"/>
+  <path d="M168 200v-28" stroke="#2A2A2A" stroke-width="3" stroke-linecap="round"/>
+  <!-- neck head -->
+  <rect x="128" y="122" width="24" height="28" rx="10" fill="#E8C4B0"/>
+  <circle cx="140" cy="92" r="42" fill="#E8C4B0"/>
+  <!-- long wavy hair -->
+  <path d="M98 95c2-34 28-56 42-56s40 22 42 56c-8-16-22-26-42-26s-34 10-42 26z" fill="#2A2A2A"/>
+  <path d="M100 105c4 30 8 55 6 75 0 0-18-20-20-48 0-10 6-20 14-27z" fill="#2A2A2A"/>
+  <path d="M180 105c-4 30-8 55-6 75 0 0 18-20 20-48 0-10-6-20-14-27z" fill="#2A2A2A"/>
+  <path d="M108 155c10 8 6 28 0 40" stroke="#2A2A2A" stroke-width="12" stroke-linecap="round"/>
+  <!-- calm face -->
+  <ellipse cx="126" cy="94" rx="4" ry="5" fill="#2A2A2A"/>
+  <ellipse cx="154" cy="94" rx="4" ry="5" fill="#2A2A2A"/>
+  <path d="M124 92c2-3 5-4 8-2" stroke="#2A2A2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M148 90c3-2 6-1 8 2" stroke="#2A2A2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M132 112c4 4 12 4 16 0" stroke="#C97B84" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="116" cy="104" r="5" fill="#F0B8B0" opacity=".5"/>
+  <circle cx="164" cy="104" r="5" fill="#F0B8B0" opacity=".5"/>
+  <!-- arms -->
+  <path d="M96 175c-10 20-12 40-8 55" stroke="#E8C4B0" stroke-width="12" stroke-linecap="round"/>
+  <path d="M184 175c8 16 10 36 6 52" stroke="#E8C4B0" stroke-width="12" stroke-linecap="round"/>
+</svg>

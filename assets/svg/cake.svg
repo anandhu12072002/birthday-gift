@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+  <ellipse cx="100" cy="175" rx="70" ry="10" fill="#E8D5F0" opacity=".6"/>
+  <!-- bottom tier -->
+  <rect x="40" y="120" width="120" height="50" rx="10" fill="#F0A8C0"/>
+  <path d="M40 135c10 8 20 8 30 0s20-8 30 0 20 8 30 0 20-8 30 0" stroke="#E88AAB" stroke-width="4" fill="none"/>
+  <!-- top tier -->
+  <rect x="60" y="85" width="80" height="40" rx="8" fill="#C9A0DC"/>
+  <path d="M60 100c8 6 16 6 24 0s16-6 24 0 16 6 24 0 16-6 24 0" stroke="#B588CF" stroke-width="3" fill="none"/>
+  <!-- plate shine -->
+  <ellipse cx="100" cy="168" rx="62" ry="6" fill="#fff" opacity=".25"/>
+  <!-- candles -->
+  <g class="candle" data-candle="0">
+    <rect x="78" y="58" width="6" height="28" rx="2" fill="#F7F2F8"/>
+    <path class="flame" d="M81 58c0-8 4-12 4-12s4 4 4 12c0 4-2 6-4 6s-4-2-4-6z" fill="#E6B422"/>
+    <circle class="flame-core" cx="85" cy="54" r="2" fill="#FFF3C4"/>
+  </g>
+  <g class="candle" data-candle="1">
+    <rect x="97" y="52" width="6" height="34" rx="2" fill="#F7F2F8"/>
+    <path class="flame" d="M100 52c0-9 4-13 4-13s4 4 4 13c0 4-2 7-4 7s-4-3-4-7z" fill="#E6B422"/>
+    <circle class="flame-core" cx="104" cy="47" r="2" fill="#FFF3C4"/>
+  </g>
+  <g class="candle" data-candle="2">
+    <rect x="116" y="58" width="6" height="28" rx="2" fill="#F7F2F8"/>
+    <path class="flame" d="M119 58c0-8 4-12 4-12s4 4 4 12c0 4-2 6-4 6s-4-2-4-6z" fill="#E6B422"/>
+    <circle class="flame-core" cx="123" cy="54" r="2" fill="#FFF3C4"/>
+  </g>
+  <!-- gold drip -->
+  <circle cx="70" cy="128" r="4" fill="#D4AF37"/>
+  <circle cx="130" cy="128" r="4" fill="#D4AF37"/>
+  <circle cx="100" cy="90" r="3" fill="#D4AF37"/>
+</svg>

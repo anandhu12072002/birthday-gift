@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F3F6F8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Happy Birthday</title>
+    <meta name="description" content="A cinematic birthday gift, made just for you." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient__orb ambient__orb--a"></span>
+      <span class="ambient__orb ambient__orb--b"></span>
+      <span class="ambient__orb ambient__orb--c"></span>
+      <span class="ambient__grid"></span>
+      <span class="ambient__grain"></span>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"><span></span></div>
+    <div class="balloons" id="balloons" aria-hidden="true"></div>
+
+    <!-- Stage 1: Candle -->
+    <section class="portal portal--candle" id="portal" aria-label="Make a wish">
+      <h1 class="portal-title portal-title--soft">
+        Happiest Birthday<br />
+        <span class="name-text" data-bind="name">Parivalla</span>
+        <span class="name-icon" aria-hidden="true">🕊️</span>
+      </h1>
+      <button class="wish-cake" id="wishCake" type="button" aria-label="Blow out the candles">
+        <span class="wish-ring wish-ring--outer" aria-hidden="true"></span>
+        <span class="wish-ring wish-ring--inner" aria-hidden="true"></span>
+        <svg class="cake-svg wish-cake-svg" viewBox="0 0 200 200" width="200" height="200" aria-hidden="true">
+          <ellipse class="cake-shadow" cx="100" cy="174" rx="66" ry="9" fill="#c8d0d8" opacity="0.55" />
+          <!-- bottom tier: soft cream -->
+          <rect class="cake-tier cake-tier--bottom" x="42" y="118" width="116" height="48" rx="12" fill="#FFF7F0" />
+          <path class="cake-icing" d="M42 128c12 8 24 8 36 0s24-8 36 0 24 8 36 0 8-2 8-2" stroke="#FF8FAB" stroke-width="4" fill="none" stroke-linecap="round" />
+          <!-- top tier: blush -->
+          <rect class="cake-tier cake-tier--top" x="60" y="84" width="80" height="40" rx="10" fill="#FFB4C8" />
+          <path class="cake-icing cake-icing--top" d="M60 96c10 6 20 6 30 0s20-6 30 0 14 4 20 0" stroke="#FFE5EC" stroke-width="3.5" fill="none" stroke-linecap="round" />
+          <!-- gold drip accents -->
+          <circle class="cake-gem" cx="72" cy="126" r="3.2" fill="#F4C430" />
+          <circle class="cake-gem" cx="100" cy="122" r="3.2" fill="#F4C430" />
+          <circle class="cake-gem" cx="128" cy="126" r="3.2" fill="#F4C430" />
+          <circle class="cake-gem" cx="100" cy="92" r="2.6" fill="#FFF7F0" />
+          <g class="candle candle--1">
+            <rect x="78" y="56" width="6" height="28" rx="2" fill="#ffffff" />
+            <path class="flame" d="M81 56c0-8 4-12 4-12s4 4 4 12c0 4-2 6-4 6s-4-2-4-6z" fill="#FFB703" />
+            <circle class="flame-core" cx="85" cy="52" r="1.6" fill="#FFF3BF" />
+          </g>
+          <g class="candle candle--2">
+            <rect x="97" y="50" width="6" height="34" rx="2" fill="#ffffff" />
+            <path class="flame" d="M100 50c0-9 4-13 4-13s4 4 4 13c0 4-2 7-4 7s-4-3-4-7z" fill="#FFB703" />
+            <circle class="flame-core" cx="104" cy="45" r="1.8" fill="#FFF3BF" />
+          </g>
+          <g class="candle candle--3">
+            <rect x="116" y="56" width="6" height="28" rx="2" fill="#ffffff" />
+            <path class="flame" d="M119 56c0-8 4-12 4-12s4 4 4 12c0 4-2 6-4 6s-4-2-4-6z" fill="#FFB703" />
+            <circle class="flame-core" cx="123" cy="52" r="1.6" fill="#FFF3BF" />
+          </g>
+        </svg>
+      </button>
+      <p class="portal-hint" id="blowHint">
+        <span class="enter-label" data-mobile="Tap the cake · make a wish" data-desktop="Click the cake · make a wish">Tap the cake · make a wish</span>
+      </p>
+    </section>
+
+    <!-- Stage 2: Sweet letter after blow -->
+    <section class="letter-stage" id="letterStage" hidden aria-label="Birthday letter">
+      <div class="letter-card">
+        <h2 class="letter-stage-title">A small letter for&nbsp;you&nbsp;!!</h2>
+        <div class="letter-stage-body" id="letterStageBody"></div>
+        <button class="btn" id="enterBtn" type="button">Open your gift</button>
+      </div>
+    </section>
+
+    <main class="world" id="world" hidden>
+      <section class="hero" id="hero">
+        <div class="hero-frame">
+          <div class="photo-stack">
+            <img
+              class="photo-blur"
+              src="assets/photos/01-lavender.jpg"
+              alt=""
+              aria-hidden="true"
+            />
+            <img
+              class="photo-main hero-img"
+              src="assets/photos/01-lavender.jpg"
+              alt=""
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" data-bind="dateLabel">Your special day</p>
+          <h1 class="hero-name">
+            <span data-bind="name">Parivalla</span>
+            <span class="name-icon" aria-hidden="true">🕊️</span>
+          </h1>
+          <p class="hero-line" data-bind="heroLine"></p>
+          <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+        </div>
+      </section>
+
+      <section class="levels" id="levels" aria-label="Unlock levels">
+        <div class="shell levels-intro">
+          <p class="eyebrow">Play to unlock</p>
+          <h2 class="section-title">Three little levels</h2>
+        </div>
+
+        <ol class="levels-progress" id="levelsProgress" aria-label="Level progress">
+          <li class="is-active" data-step="1"><span>1</span> Wish</li>
+          <li data-step="2"><span>2</span> Hearts</li>
+          <li data-step="3"><span>3</span> Path</li>
+        </ol>
+
+        <!-- Level 1: Wish Slider -->
+        <article class="level-panel is-active" id="level1" data-level="1">
+          <div class="level-card">
+            <p class="level-hint">Slide from 0 all the way to ∞</p>
+            <div class="wish-slider" id="wishSlider">
+              <div class="wish-slider__visual" aria-hidden="true">
+                <div class="wish-slider__fill" id="wishSliderFill"></div>
+                <span class="wish-slider__thumb" id="wishSliderThumb">♥</span>
+              </div>
+              <input
+                class="wish-slider__input"
+                id="wishSliderInput"
+                type="range"
+                min="0"
+                max="1000"
+                value="0"
+                step="1"
+                aria-label="Wish slider from 0 to infinity"
+              />
+              <div class="wish-slider__labels" aria-hidden="true">
+                <span>0</span>
+                <span>∞</span>
+              </div>
+            </div>
+          </div>
+          <div class="level-reveal" id="reveal1" hidden>
+            <p class="level-kicker">Memory unlocked</p>
+            <div class="photo-stack level-photo">
+              <img class="photo-blur" src="assets/photos/05-pink.jpg" alt="" aria-hidden="true" />
+              <img class="photo-main" src="assets/photos/05-pink.jpg" alt="Unlocked memory" />
+            </div>
+            <button class="btn" type="button" data-continue="2">Continue to Hearts</button>
+          </div>
+        </article>
+
+        <!-- Level 2: Heart Tic Tac Toe -->
+        <article class="level-panel" id="level2" data-level="2" hidden>
+          <div class="level-card">
+            <p class="level-kicker">Level 2</p>
+            <h3 class="level-title">Heart Tic Tac Toe</h3>
+            <p class="level-hint" id="tttStatus">You are ♥ · Dove is 🕊 · Beat the dove</p>
+            <div class="ttt-board" id="tttBoard" role="grid" aria-label="Tic tac toe board">
+              <button type="button" role="gridcell" data-cell="0" aria-label="Cell 1"></button>
+              <button type="button" role="gridcell" data-cell="1" aria-label="Cell 2"></button>
+              <button type="button" role="gridcell" data-cell="2" aria-label="Cell 3"></button>
+              <button type="button" role="gridcell" data-cell="3" aria-label="Cell 4"></button>
+              <button type="button" role="gridcell" data-cell="4" aria-label="Cell 5"></button>
+              <button type="button" role="gridcell" data-cell="5" aria-label="Cell 6"></button>
+              <button type="button" role="gridcell" data-cell="6" aria-label="Cell 7"></button>
+              <button type="button" role="gridcell" data-cell="7" aria-label="Cell 8"></button>
+              <button type="button" role="gridcell" data-cell="8" aria-label="Cell 9"></button>
+            </div>
+            <button class="btn btn--ghost" type="button" id="tttRetry" hidden>Try again</button>
+          </div>
+          <div class="level-reveal" id="reveal2" hidden>
+            <p class="level-kicker">Memory unlocked</p>
+            <div class="photo-stack level-photo">
+              <img class="photo-blur" src="assets/photos/04-black-gold.jpg" alt="" aria-hidden="true" />
+              <img class="photo-main" src="assets/photos/04-black-gold.jpg" alt="Unlocked memory" />
+            </div>
+            <button class="btn" type="button" data-continue="3">Continue to Path</button>
+          </div>
+        </article>
+
+        <!-- Level 3: Friendship Path -->
+        <article class="level-panel" id="level3" data-level="3" hidden>
+          <div class="level-card">
+            <p class="level-kicker">Level 3</p>
+            <h3 class="level-title">Friendship Path</h3>
+            <p class="level-hint">Drag the dove through the corridors to ∞</p>
+            <div class="maze maze--corridor" id="maze" aria-label="Friendship maze">
+              <div class="maze-grid" id="mazeGrid"></div>
+              <div class="maze-piece" id="mazePiece" aria-hidden="true">🕊</div>
+            </div>
+          </div>
+          <div class="level-reveal" id="reveal3" hidden>
+            <p class="level-kicker">Memory unlocked</p>
+            <div class="photo-stack level-photo">
+              <img class="photo-blur" src="assets/photos/02-mustard-a.jpg" alt="" aria-hidden="true" />
+              <img class="photo-main" src="assets/photos/02-mustard-a.jpg" alt="Unlocked memory" />
+            </div>
+            <button class="btn" type="button" data-continue="done">See soft moments</button>
+          </div>
+        </article>
+      </section>
+
+      <section class="gallery" id="stripWrap">
+        <div class="shell">
+          <p class="eyebrow">Archive</p>
+          <h2 class="section-title">Soft moments</h2>
+        </div>
+        <div class="gallery-marquee" id="photoStrip" aria-label="Photo moments">
+          <div class="gallery-track">
+            <figure><img src="assets/photos/moments/01-cake.jpg" alt="" loading="lazy" /></figure>
+            <figure><img src="assets/photos/moments/02-park-peace.jpg" alt="" loading="lazy" /></figure>
+            <figure><img src="assets/photos/moments/03-swing.jpg" alt="" loading="lazy" /></figure>
+            <figure><img src="assets/photos/moments/04-flower-crowns.jpg" alt="" loading="lazy" /></figure>
+            <figure><img src="assets/photos/moments/06-bench-heart.jpg" alt="" loading="lazy" /></figure>
+            <figure><img src="assets/photos/moments/07-red-heart.jpg" alt="" loading="lazy" /></figure>
+            <figure><img src="assets/photos/moments/08-lakeside.jpg" alt="" loading="lazy" /></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="finale" id="finale">
+        <div class="shell finale-inner">
+          <h2 class="section-title" data-bind="finaleLine">Another year of you — my favorite chapter.</h2>
+          <p class="finale-hint">Made with love · just for you</p>
+        </div>
+      </section>
+
+      <footer class="footer"><p>Forever yours</p></footer>
+    </main>
+
+    <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

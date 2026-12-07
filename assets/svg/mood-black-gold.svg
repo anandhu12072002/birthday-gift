@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 360" fill="none" aria-hidden="true">
+  <ellipse cx="140" cy="340" rx="90" ry="12" fill="#D8D4D0" opacity=".5"/>
+  <!-- blouse -->
+  <path d="M100 170c8-18 26-30 40-30s32 12 40 30l10 50H90l10-50z" fill="#2A2A2A"/>
+  <path d="M100 178h20v14H100z" fill="#D4AF37" opacity=".7"/>
+  <path d="M160 178h20v14h-20z" fill="#D4AF37" opacity=".7"/>
+  <!-- saree -->
+  <path d="M88 220c22 10 40 16 52 16s30-6 52-16v90c-18 14-36 20-52 20s-34-6-52-20v-90z" fill="#1A1A1A"/>
+  <!-- gold stripes -->
+  <path d="M110 235l40 70M125 230l40 70M140 228l40 70M155 230l30 55" stroke="#D4AF37" stroke-width="1.5" opacity=".7"/>
+  <circle cx="120" cy="250" r="2.5" fill="#D4AF37"/>
+  <circle cx="150" cy="270" r="2.5" fill="#D4AF37"/>
+  <circle cx="135" cy="290" r="2.5" fill="#D4AF37"/>
+  <!-- gold border -->
+  <path d="M88 300h104" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+  <!-- neck head -->
+  <rect x="128" y="128" width="24" height="28" rx="10" fill="#E8C4B0"/>
+  <circle cx="140" cy="96" r="42" fill="#E8C4B0"/>
+  <!-- wavy hair -->
+  <path d="M98 100c2-36 28-58 42-58s40 22 42 58c-6-18-20-28-42-28s-36 10-42 28z" fill="#2A2A2A"/>
+  <path d="M100 110c6 28 14 48 22 58-16-4-28-20-30-42 0-6 4-12 8-16z" fill="#2A2A2A"/>
+  <path d="M180 110c-6 28-14 48-22 58 16-4 28-20 30-42 0-6-4-12-8-16z" fill="#2A2A2A"/>
+  <path d="M108 150c8 10 4 24-2 32" stroke="#2A2A2A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M172 150c-8 10-4 24 2 32" stroke="#2A2A2A" stroke-width="10" stroke-linecap="round"/>
+  <!-- joyful face -->
+  <path d="M118 98c0 4 4 7 8 7s8-3 8-7" fill="#2A2A2A"/>
+  <path d="M146 98c0 4 4 7 8 7s8-3 8-7" fill="#2A2A2A"/>
+  <path d="M116 94c3-4 7-5 11-2" stroke="#2A2A2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M153 92c3-3 7-3 11 1" stroke="#2A2A2A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M128 116c5 8 18 8 24 0" stroke="#C97B84" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="112" cy="108" r="6" fill="#F0B8B0" opacity=".55"/>
+  <circle cx="168" cy="108" r="6" fill="#F0B8B0" opacity=".55"/>
+  <!-- jhumka -->
+  <circle cx="98" cy="112" r="5" fill="#A8ADB2"/>
+  <circle cx="98" cy="122" r="3.5" fill="#8A9096"/>
+  <!-- bangles -->
+  <path d="M78 200c-6 18-4 38 4 52" stroke="#E8C4B0" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="74" cy="220" r="6" fill="#2A2A2A"/>
+  <circle cx="72" cy="232" r="6" fill="#3A3A3A"/>
+  <circle cx="72" cy="244" r="6" fill="#2A2A2A"/>
+</svg>
