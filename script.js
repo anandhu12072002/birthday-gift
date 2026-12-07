@@ -3,8 +3,8 @@
  */
 const CONTENT = {
   name: "Parivalla",
+  heroName: "Ashi",
   dateLabel: "Your special day",
-  heroLine: "A quiet little place made of your favorite frames.",
   finaleLine: "Another year of you — my favorite chapter.",
   letter: [
     "Happiest 25th Birthday, my girl! ❤️",
