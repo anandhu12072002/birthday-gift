@@ -1010,6 +1010,15 @@ button {
   font-weight: 500;
 }
 
+.level-kicker--ink,
+#reveal2 .level-kicker {
+  color: #14181f !important;
+}
+
+.level-kicker--gold {
+  color: #d4a017;
+}
+
 .level-title {
   margin: 0 0 0.35rem;
   font-family: var(--display);
