@@ -732,10 +732,10 @@ button {
   align-items: center;
   justify-content: center;
   padding:
-    calc(1.5rem + var(--safe-t))
-    calc(1.2rem + var(--safe-r))
-    calc(1.5rem + var(--safe-b))
-    calc(1.2rem + var(--safe-l));
+    calc(0.85rem + var(--safe-t))
+    calc(1rem + var(--safe-r))
+    calc(1.75rem + var(--safe-b) + 2.5rem)
+    calc(1rem + var(--safe-l));
   background: rgba(243, 246, 248, 0.72);
   backdrop-filter: blur(16px) saturate(1.15);
   opacity: 0;
@@ -757,12 +757,14 @@ button {
   width: min(100%, 440px);
   max-width: 440px;
   margin-inline: auto;
-  max-height: min(78dvh, 640px);
-  overflow: auto;
+  max-height: min(82dvh, 640px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   background: rgba(255, 255, 255, 0.92);
   border: 1px solid var(--line);
-  border-radius: 28px;
-  padding: 1.55rem 1.35rem 1.4rem;
+  border-radius: 24px;
+  padding: 1.15rem 1.1rem 1rem;
   box-shadow:
     0 24px 60px rgba(20, 24, 31, 0.12),
     inset 0 1px 0 rgba(255, 255, 255, 0.9);
@@ -778,29 +780,41 @@ button {
 }
 
 .letter-stage-title {
-  margin: 0.3rem 0 1rem;
+  flex-shrink: 0;
+  margin: 0 0 0.65rem;
   font-family: var(--display);
-  font-size: clamp(1.55rem, 6.5vw, 2.2rem);
+  font-size: clamp(1.35rem, 5.5vw, 2.1rem);
   font-weight: 500;
   color: var(--ink);
   line-height: 1.2;
   text-wrap: balance;
 }
 
+.letter-stage-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-right: 0.15rem;
+}
+
 .letter-stage-body p {
-  margin: 0 0 0.95rem;
+  margin: 0 0 0.75rem;
   font-family: var(--display);
-  font-size: 1.15rem;
-  line-height: 1.65;
+  font-size: clamp(0.95rem, 3.8vw, 1.12rem);
+  line-height: 1.55;
   color: var(--ink);
 }
 
 .letter-stage-body p:last-child {
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.35rem;
 }
 
 .letter-card .btn {
+  flex-shrink: 0;
   width: 100%;
+  margin-top: 0.9rem;
+  min-height: 48px;
 }
 
 /* ---------- World ---------- */
